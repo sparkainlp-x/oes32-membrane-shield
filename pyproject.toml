@@ -8,7 +8,7 @@ version = "2.0.1"
 description = "Authenticated OES-32 state-machine membrane shield"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = ["cryptography>=50,<51"]
+dependencies = ["cryptography>=50,<52"]
 license = { text = "AGPL-3.0-only" }
 authors = [{ name = "Jean-François Brisson" }]
 keywords = ["state-machine", "authentication", "symmetry", "circuit-breaker"]
